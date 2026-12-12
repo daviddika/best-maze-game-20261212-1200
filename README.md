@@ -1,8 +1,8 @@
 # Lanterndeep: The Ninefold Maze
 
 [![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
-[![rank](https://make.fun/badge/best-maze-game-20261212-1200/rank.svg?repo=daviddika/best-maze-game-20261212-1200)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
-[![reward](https://make.fun/badge/best-maze-game-20261212-1200/reward.svg?repo=daviddika/best-maze-game-20261212-1200)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/daviddika/best-maze-game-20261212-1200/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/daviddika/best-maze-game-20261212-1200/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
 A lantern-bearer descends nine procedurally generated maze realms beneath the
 world — the Ember Halls, the Drowned Archive, the Verdant Labyrinth, and six
